@@ -17,7 +17,7 @@ API ?= https://localhost:8443
 # refusing a node log under /tmp. Both landed on the server's main
 # branch; against the newest RELEASE every workflow aborts in its first
 # second. Pin a release tag here once one carries that fix.
-API_IMAGE ?= ghcr.io/bbockelm/golang-htcondor:devel
+API_IMAGE ?= ghcr.io/htcondor/golang-htcondor:devel
 POOL_IMAGE ?= htcondor/mini:latest
 # The port the demo server listens on, inside the container and out --
 # the same number both sides, which scripts/e2e.sh explains. Override

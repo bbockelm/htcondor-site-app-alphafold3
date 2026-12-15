@@ -30,7 +30,7 @@ APP="${APP:-$(basename "$PWD")}"
 # DAGMan job and stops DAGMan treating a node log under /tmp as a fatal
 # error. Against the newest release every workflow aborts in its first
 # second, and only the workflow spec fails -- which reads like the app.
-API_IMAGE="${API_IMAGE:-ghcr.io/bbockelm/golang-htcondor:devel}"
+API_IMAGE="${API_IMAGE:-ghcr.io/htcondor/golang-htcondor:devel}"
 POOL_IMAGE="${POOL_IMAGE:-htcondor/mini:latest}"
 # The SAME port inside the container and out, which is not fussiness.
 # Logging in is a real OAuth round trip and the server builds the IdP's
